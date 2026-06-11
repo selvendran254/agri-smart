@@ -1,0 +1,17 @@
+{
+  "testEnvironment": "node",
+  "testTimeout": 30000,
+  "testMatch": ["**/tests/**/*.test.js"],
+  "collectCoverageFrom": [
+    "routes/**/*.js",
+    "middleware/**/*.js",
+    "utils/**/*.js",
+    "!utils/seedDatabase.js",
+    "!utils/simulateDevices.js"
+  ],
+  "coverageReporters": ["text", "lcov", "html"],
+  "coverageDirectory": "coverage",
+  "verbose": true,
+  "forceExit": true,
+  "detectOpenHandles": true
+}
